@@ -1,0 +1,99 @@
+[
+  {
+    "id": "admin_001",
+    "email": "admin@education.dz",
+    "fullName": "أحمد بن محمد الإداري",
+    "role": "admin",
+    "employeeNumber": "ADM001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605046"
+  },
+  {
+    "id": "director_001",
+    "email": "director1@education.dz",
+    "fullName": "فاطمة بنت علي المديرة",
+    "role": "director",
+    "employeeNumber": "DIR001",
+    "establishmentId": "establishment_001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605104"
+  },
+  {
+    "id": "director_002",
+    "email": "director2@education.dz",
+    "fullName": "محمد الأمين المدير",
+    "role": "director",
+    "employeeNumber": "DIR002",
+    "establishmentId": "establishment_002",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605122"
+  },
+  {
+    "id": "director_003",
+    "email": "director3@education.dz",
+    "fullName": "خديجة بنت عمر المديرة",
+    "role": "director",
+    "employeeNumber": "DIR003",
+    "establishmentId": "establishment_003",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605138"
+  },
+  {
+    "id": "director_004",
+    "email": "director4@education.dz",
+    "fullName": "عبد الرحمن المدير",
+    "role": "director",
+    "employeeNumber": "DIR004",
+    "establishmentId": "establishment_004",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605153"
+  },
+  {
+    "id": "director_005",
+    "email": "director5@education.dz",
+    "fullName": "زينب بنت حسن المديرة",
+    "role": "director",
+    "employeeNumber": "DIR005",
+    "establishmentId": "establishment_005",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605170"
+  },
+  {
+    "id": "inspector_001",
+    "email": "inspector1@education.dz",
+    "fullName": "عبد الله بن أحمد المفتش",
+    "role": "inspector",
+    "employeeNumber": "INS001",
+    "communes": [
+      "commune_001",
+      "commune_002"
+    ],
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605266"
+  },
+  {
+    "id": "inspector_002",
+    "email": "inspector2@education.dz",
+    "fullName": "أمينة بنت محمد المفتشة",
+    "role": "inspector",
+    "employeeNumber": "INS002",
+    "communes": [
+      "commune_003",
+      "commune_004"
+    ],
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605286"
+  },
+  {
+    "id": "inspector_003",
+    "email": "inspector3@education.dz",
+    "fullName": "يوسف بن عمر المفتش",
+    "role": "inspector",
+    "employeeNumber": "INS003",
+    "communes": [
+      "commune_005"
+    ],
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.605306"
+  }
+]

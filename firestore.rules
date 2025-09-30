@@ -1,0 +1,380 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions for role-based access control
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getUserRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+    
+    function isTeacher() {
+      return isAuthenticated() && getUserRole() == 'teacher';
+    }
+    
+    function isInspector() {
+      return isAuthenticated() && getUserRole() == 'inspector';
+    }
+    
+    function isDirector() {
+      return isAuthenticated() && getUserRole() == 'director';
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && getUserRole() == 'admin';
+    }
+    
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    
+    function isOwner(resourceUserId) {
+      return isAuthenticated() && request.auth.uid == resourceUserId;
+    }
+    
+    function isInSameCommune(targetCommune) {
+      let userData = getUserData();
+      return userData.communes != null && targetCommune in userData.communes;
+    }
+    
+    function isInSameEstablishment(targetEstablishmentId) {
+      let userData = getUserData();
+      return userData.establishmentId == targetEstablishmentId;
+    }
+    
+    function canAccessTeacherData(teacherData) {
+      let userData = getUserData();
+      
+      // Teachers can only access their own data
+      if (isTeacher()) {
+        return request.auth.uid == teacherData.id;
+      }
+      
+      // Inspectors can access teachers in their communes
+      if (isInspector()) {
+        return teacherData.commune in userData.communes;
+      }
+      
+      // Directors can access teachers in their establishment
+      if (isDirector()) {
+        return teacherData.establishmentId == userData.establishmentId;
+      }
+      
+      // Admins can access all data
+      return isAdmin();
+    }
+    
+    // Users collection rules
+    match /users/{userId} {
+      allow read: if isAuthenticated() && (
+        // Users can read their own data
+        request.auth.uid == userId ||
+        // Inspectors can read teachers in their communes
+        (isInspector() && resource.data.role == 'teacher' && 
+         resource.data.commune in getUserData().communes) ||
+        // Directors can read teachers in their establishment
+        (isDirector() && resource.data.role == 'teacher' && 
+         resource.data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all users
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Users can update their own data (except role and sensitive fields)
+        (request.auth.uid == userId && 
+         !('role' in request.resource.data.diff(resource.data).affectedKeys()) &&
+         !('employeeNumber' in request.resource.data.diff(resource.data).affectedKeys())) ||
+        // Admins can create/update all users
+        isAdmin()
+      );
+      
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Teachers collection rules
+    match /teachers/{teacherId} {
+      allow read: if isAuthenticated() && canAccessTeacherData(resource.data);
+      
+      allow write: if isAuthenticated() && (
+        // Teachers can update their own data
+        (isTeacher() && request.auth.uid == teacherId) ||
+        // Inspectors can update teachers in their communes
+        (isInspector() && resource.data.commune in getUserData().communes) ||
+        // Directors can update teachers in their establishment
+        (isDirector() && resource.data.establishmentId == getUserData().establishmentId) ||
+        // Admins can update all teachers
+        isAdmin()
+      );
+      
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Pedagogical documents rules
+    match /pedagogical_documents/{documentId} {
+      allow read: if isAuthenticated() && (
+        // Teachers can read their own documents
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Inspectors can read documents of teachers in their communes
+        (isInspector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.commune in getUserData().communes) ||
+        // Directors can read documents of teachers in their establishment
+        (isDirector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all documents
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Teachers can create/update their own documents
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can create/update all documents
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // Teachers can create their own documents
+        (isTeacher() && request.auth.uid == request.resource.data.teacherId) ||
+        // Admins can create all documents
+        isAdmin()
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Teachers can delete their own documents
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can delete all documents
+        isAdmin()
+      );
+    }
+    
+    // Attendance records rules
+    match /attendance/{attendanceId} {
+      allow read: if isAuthenticated() && (
+        // Teachers can read their own attendance records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Inspectors can read attendance of teachers in their communes
+        (isInspector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.commune in getUserData().communes) ||
+        // Directors can read attendance of teachers in their establishment
+        (isDirector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all attendance records
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Teachers can create/update their own attendance records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can create/update all attendance records
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // Teachers can create their own attendance records
+        (isTeacher() && request.auth.uid == request.resource.data.teacherId) ||
+        // Admins can create all attendance records
+        isAdmin()
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Teachers can delete their own attendance records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can delete all attendance records
+        isAdmin()
+      );
+    }
+    
+    // Grades records rules
+    match /grades/{gradeId} {
+      allow read: if isAuthenticated() && (
+        // Teachers can read their own grade records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Inspectors can read grades of teachers in their communes
+        (isInspector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.commune in getUserData().communes) ||
+        // Directors can read grades of teachers in their establishment
+        (isDirector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all grade records
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Teachers can create/update their own grade records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can create/update all grade records
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // Teachers can create their own grade records
+        (isTeacher() && request.auth.uid == request.resource.data.teacherId) ||
+        // Admins can create all grade records
+        isAdmin()
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Teachers can delete their own grade records
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Admins can delete all grade records
+        isAdmin()
+      );
+    }
+    
+    // Inspection reports rules
+    match /inspection_reports/{reportId} {
+      allow read: if isAuthenticated() && (
+        // Teachers can read reports about them
+        (isTeacher() && request.auth.uid == resource.data.teacherId) ||
+        // Inspectors can read their own reports and reports in their communes
+        (isInspector() && (
+          request.auth.uid == resource.data.inspectorId ||
+          get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.commune in getUserData().communes
+        )) ||
+        // Directors can read reports of teachers in their establishment
+        (isDirector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.teacherId)).data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all reports
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Inspectors can create/update their own reports
+        (isInspector() && request.auth.uid == resource.data.inspectorId) ||
+        // Admins can create/update all reports
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // Inspectors can create reports for teachers in their communes
+        (isInspector() && request.auth.uid == request.resource.data.inspectorId &&
+         get(/databases/$(database)/documents/teachers/$(request.resource.data.teacherId)).data.commune in getUserData().communes) ||
+        // Admins can create all reports
+        isAdmin()
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Inspectors can delete their own reports
+        (isInspector() && request.auth.uid == resource.data.inspectorId) ||
+        // Admins can delete all reports
+        isAdmin()
+      );
+    }
+    
+    // Establishments collection rules
+    match /establishments/{establishmentId} {
+      allow read: if isAuthenticated();
+      
+      allow write: if isAuthenticated() && (
+        // Directors can update their own establishment
+        (isDirector() && getUserData().establishmentId == establishmentId) ||
+        // Admins can update all establishments
+        isAdmin()
+      );
+      
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Communes collection rules
+    match /communes/{communeId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // System settings rules
+    match /system_settings/{settingId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Notifications rules
+    match /notifications/{notificationId} {
+      allow read: if isAuthenticated() && (
+        // Users can read their own notifications
+        request.auth.uid == resource.data.userId ||
+        // Admins can read all notifications
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Users can update their own notifications (mark as read)
+        request.auth.uid == resource.data.userId ||
+        // Admins can create/update all notifications
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // System can create notifications for users
+        isAdmin() ||
+        // Users can create notifications for themselves
+        request.auth.uid == request.resource.data.userId
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Users can delete their own notifications
+        request.auth.uid == resource.data.userId ||
+        // Admins can delete all notifications
+        isAdmin()
+      );
+    }
+    
+    // Audit logs rules (read-only for most users)
+    match /audit_logs/{logId} {
+      allow read: if isAdmin();
+      allow write: if false; // Only server-side functions can write audit logs
+      allow create: if false; // Only server-side functions can create audit logs
+      allow delete: if isAdmin();
+    }
+    
+    // File metadata rules
+    match /file_metadata/{fileId} {
+      allow read: if isAuthenticated() && (
+        // Users can read metadata of their own files
+        request.auth.uid == resource.data.uploadedBy ||
+        // Inspectors can read file metadata of teachers in their communes
+        (isInspector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.uploadedBy)).data.commune in getUserData().communes) ||
+        // Directors can read file metadata of teachers in their establishment
+        (isDirector() && 
+         get(/databases/$(database)/documents/teachers/$(resource.data.uploadedBy)).data.establishmentId == getUserData().establishmentId) ||
+        // Admins can read all file metadata
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Users can update metadata of their own files
+        request.auth.uid == resource.data.uploadedBy ||
+        // Admins can update all file metadata
+        isAdmin()
+      );
+      
+      allow create: if isAuthenticated() && (
+        // Users can create metadata for their own files
+        request.auth.uid == request.resource.data.uploadedBy ||
+        // Admins can create all file metadata
+        isAdmin()
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Users can delete metadata of their own files
+        request.auth.uid == resource.data.uploadedBy ||
+        // Admins can delete all file metadata
+        isAdmin()
+      );
+    }
+    
+    // Default deny rule for any other collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

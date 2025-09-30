@@ -1,0 +1,57 @@
+[
+  {
+    "id": "establishment_001",
+    "name": "مدرسة النور الابتدائية",
+    "type": "primary",
+    "commune": "commune_001",
+    "address": "حي النور، الجزائر الوسطى",
+    "phone": "021123456",
+    "email": "nour.primary@education.dz",
+    "directorId": "director_001",
+    "createdAt": "2025-09-30T17:53:21.603598"
+  },
+  {
+    "id": "establishment_002",
+    "name": "مدرسة الأمل الابتدائية",
+    "type": "primary",
+    "commune": "commune_002",
+    "address": "شارع الاستقلال، باب الوادي",
+    "phone": "021234567",
+    "email": "amal.primary@education.dz",
+    "directorId": "director_002",
+    "createdAt": "2025-09-30T17:53:21.603647"
+  },
+  {
+    "id": "establishment_003",
+    "name": "مدرسة المستقبل الابتدائية",
+    "type": "primary",
+    "commune": "commune_003",
+    "address": "حي السلام، الحراش",
+    "phone": "021345678",
+    "email": "mustaqbal.primary@education.dz",
+    "directorId": "director_003",
+    "createdAt": "2025-09-30T17:53:21.603670"
+  },
+  {
+    "id": "establishment_004",
+    "name": "مدرسة الفجر الابتدائية",
+    "type": "primary",
+    "commune": "commune_004",
+    "address": "حي الصباح، وهران",
+    "phone": "041123456",
+    "email": "fajr.primary@education.dz",
+    "directorId": "director_004",
+    "createdAt": "2025-09-30T17:53:21.603691"
+  },
+  {
+    "id": "establishment_005",
+    "name": "مدرسة العلم الابتدائية",
+    "type": "primary",
+    "commune": "commune_005",
+    "address": "شارع العلم، قسنطينة",
+    "phone": "031123456",
+    "email": "ilm.primary@education.dz",
+    "directorId": "director_005",
+    "createdAt": "2025-09-30T17:53:21.603712"
+  }
+]

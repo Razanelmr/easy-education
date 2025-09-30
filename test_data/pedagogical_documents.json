@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "doc_teacher_001_1",
+    "teacherId": "teacher_001",
+    "title": "مذكرة بيداغوجية - اللغة العربية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_001_1/file_1.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-11-26T16:53:21.617600",
+    "updatedAt": "2025-09-30T17:53:21.618229"
+  },
+  {
+    "id": "doc_teacher_001_2",
+    "teacherId": "teacher_001",
+    "title": "تحضير الدرس - التربية البدنية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_001_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_001_2/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-02-24T16:53:21.618350",
+    "updatedAt": "2025-09-30T17:53:21.618365"
+  },
+  {
+    "id": "doc_teacher_001_3",
+    "teacherId": "teacher_001",
+    "title": "تقييم الطلاب - التربية الإسلامية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_001_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_001_3/file_2.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-09-07T17:53:21.618416",
+    "updatedAt": "2025-09-30T17:53:21.618426"
+  },
+  {
+    "id": "doc_teacher_001_4",
+    "teacherId": "teacher_001",
+    "title": "ورقة عمل - الرياضيات",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_001_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_001_4/file_2.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "عاجل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-03-30T17:53:21.618473",
+    "updatedAt": "2025-09-30T17:53:21.618520"
+  },
+  {
+    "id": "doc_teacher_001_5",
+    "teacherId": "teacher_001",
+    "title": "برنامج سنوي - التربية الإسلامية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_001_5/file_1.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "مهم"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-10T16:53:21.618568",
+    "updatedAt": "2025-09-30T17:53:21.618600"
+  },
+  {
+    "id": "doc_teacher_002_1",
+    "teacherId": "teacher_002",
+    "title": "تقييم الطلاب - اللغة الفرنسية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_002_1/file_1.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "مراجعة",
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-07-14T17:53:21.618651",
+    "updatedAt": "2025-09-30T17:53:21.618662"
+  },
+  {
+    "id": "doc_teacher_002_2",
+    "teacherId": "teacher_002",
+    "title": "تحضير الدرس - العلوم الطبيعية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_002_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_002_2/file_2.pdf"
+    ],
+    "tags": [
+      "مراجعة",
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-12-26T16:53:21.618707",
+    "updatedAt": "2025-09-30T17:53:21.618715"
+  },
+  {
+    "id": "doc_teacher_002_3",
+    "teacherId": "teacher_002",
+    "title": "مذكرة بيداغوجية - العلوم الطبيعية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_002_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_002_3/file_2.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-18T17:53:21.618762",
+    "updatedAt": "2025-09-30T17:53:21.618771"
+  },
+  {
+    "id": "doc_teacher_003_1",
+    "teacherId": "teacher_003",
+    "title": "دفتر اليومية - اللغة العربية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_003_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_003_1/file_2.pdf",
+      "pedagogical_documents/doc_teacher_003_1/file_3.pdf"
+    ],
+    "tags": [
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-07-14T17:53:21.618827",
+    "updatedAt": "2025-09-30T17:53:21.618836"
+  },
+  {
+    "id": "doc_teacher_003_2",
+    "teacherId": "teacher_003",
+    "title": "برنامج سنوي - التربية الإسلامية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_003_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_003_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_003_2/file_3.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-01T17:53:21.618881",
+    "updatedAt": "2025-09-30T17:53:21.618889"
+  },
+  {
+    "id": "doc_teacher_003_3",
+    "teacherId": "teacher_003",
+    "title": "امتحان - التاريخ والجغرافيا",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_003_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_003_3/file_2.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "جديد",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-07-04T17:53:21.618937",
+    "updatedAt": "2025-09-30T17:53:21.618946"
+  },
+  {
+    "id": "doc_teacher_004_1",
+    "teacherId": "teacher_004",
+    "title": "ورقة عمل - الرياضيات",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_004_1/file_1.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-12-28T16:53:21.618993",
+    "updatedAt": "2025-09-30T17:53:21.619001"
+  },
+  {
+    "id": "doc_teacher_004_2",
+    "teacherId": "teacher_004",
+    "title": "تحضير الدرس - اللغة العربية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_004_2/file_1.pdf"
+    ],
+    "tags": [
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-12-17T16:53:21.619045",
+    "updatedAt": "2025-09-30T17:53:21.619054"
+  },
+  {
+    "id": "doc_teacher_004_3",
+    "teacherId": "teacher_004",
+    "title": "برنامج سنوي - التربية الإسلامية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_004_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_004_3/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "محدث",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-05-03T17:53:21.619101",
+    "updatedAt": "2025-09-30T17:53:21.619110"
+  },
+  {
+    "id": "doc_teacher_004_4",
+    "teacherId": "teacher_004",
+    "title": "امتحان - العلوم الطبيعية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_004_4/file_1.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "عاجل",
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-02-26T16:53:21.619156",
+    "updatedAt": "2025-09-30T17:53:21.619166"
+  },
+  {
+    "id": "doc_teacher_004_5",
+    "teacherId": "teacher_004",
+    "title": "تقييم الطلاب - التربية الفنية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_004_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_004_5/file_2.pdf",
+      "pedagogical_documents/doc_teacher_004_5/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-11-24T16:53:21.619209",
+    "updatedAt": "2025-09-30T17:53:21.619217"
+  },
+  {
+    "id": "doc_teacher_005_1",
+    "teacherId": "teacher_005",
+    "title": "ورقة عمل - التربية الفنية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_005_1/file_1.pdf"
+    ],
+    "tags": [
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-09-07T17:53:21.619267",
+    "updatedAt": "2025-09-30T17:53:21.619276"
+  },
+  {
+    "id": "doc_teacher_005_2",
+    "teacherId": "teacher_005",
+    "title": "برنامج سنوي - التربية البدنية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_005_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_005_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_005_2/file_3.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-05-11T17:53:21.619324",
+    "updatedAt": "2025-09-30T17:53:21.619336"
+  },
+  {
+    "id": "doc_teacher_005_3",
+    "teacherId": "teacher_005",
+    "title": "امتحان - التاريخ والجغرافيا",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_005_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_005_3/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-06-02T17:53:21.619381",
+    "updatedAt": "2025-09-30T17:53:21.619390"
+  },
+  {
+    "id": "doc_teacher_005_4",
+    "teacherId": "teacher_005",
+    "title": "تقييم الطلاب - اللغة الفرنسية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_005_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_005_4/file_2.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-04-04T17:53:21.619434",
+    "updatedAt": "2025-09-30T17:53:21.619445"
+  },
+  {
+    "id": "doc_teacher_006_1",
+    "teacherId": "teacher_006",
+    "title": "برنامج سنوي - التربية البدنية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_006_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_006_1/file_2.pdf",
+      "pedagogical_documents/doc_teacher_006_1/file_3.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-06-05T17:53:21.619493",
+    "updatedAt": "2025-09-30T17:53:21.619501"
+  },
+  {
+    "id": "doc_teacher_006_2",
+    "teacherId": "teacher_006",
+    "title": "مذكرة بيداغوجية - اللغة العربية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_006_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_006_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_006_2/file_3.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "جديد",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-11-21T16:53:21.619549",
+    "updatedAt": "2025-09-30T17:53:21.619557"
+  },
+  {
+    "id": "doc_teacher_006_3",
+    "teacherId": "teacher_006",
+    "title": "توزيع شهري - التاريخ والجغرافيا",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_006_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_006_3/file_2.pdf",
+      "pedagogical_documents/doc_teacher_006_3/file_3.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-03-07T16:53:21.619604",
+    "updatedAt": "2025-09-30T17:53:21.619611"
+  },
+  {
+    "id": "doc_teacher_006_4",
+    "teacherId": "teacher_006",
+    "title": "تحضير الدرس - اللغة الفرنسية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_006_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_006_4/file_2.pdf",
+      "pedagogical_documents/doc_teacher_006_4/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-07-31T17:53:21.619662",
+    "updatedAt": "2025-09-30T17:53:21.619673"
+  },
+  {
+    "id": "doc_teacher_007_1",
+    "teacherId": "teacher_007",
+    "title": "تحضير الدرس - اللغة الفرنسية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_007_1/file_1.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-02-13T16:53:21.619720",
+    "updatedAt": "2025-09-30T17:53:21.619729"
+  },
+  {
+    "id": "doc_teacher_007_2",
+    "teacherId": "teacher_007",
+    "title": "توزيع شهري - التربية الفنية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_007_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_007_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_007_2/file_3.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-01-16T16:53:21.619782",
+    "updatedAt": "2025-09-30T17:53:21.619792"
+  },
+  {
+    "id": "doc_teacher_007_3",
+    "teacherId": "teacher_007",
+    "title": "تقييم الطلاب - التربية الفنية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_007_3/file_1.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-08-08T17:53:21.619835",
+    "updatedAt": "2025-09-30T17:53:21.619844"
+  },
+  {
+    "id": "doc_teacher_007_4",
+    "teacherId": "teacher_007",
+    "title": "ورقة عمل - الرياضيات",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_007_4/file_1.pdf"
+    ],
+    "tags": [
+      "مراجعة",
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-03-22T17:53:21.619887",
+    "updatedAt": "2025-09-30T17:53:21.619896"
+  },
+  {
+    "id": "doc_teacher_007_5",
+    "teacherId": "teacher_007",
+    "title": "امتحان - التربية الإسلامية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_007_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_007_5/file_2.pdf",
+      "pedagogical_documents/doc_teacher_007_5/file_3.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "مكتمل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-04-21T17:53:21.619941",
+    "updatedAt": "2025-09-30T17:53:21.619951"
+  },
+  {
+    "id": "doc_teacher_008_1",
+    "teacherId": "teacher_008",
+    "title": "مذكرة بيداغوجية - التربية البدنية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_008_1/file_1.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-03-19T17:53:21.619999",
+    "updatedAt": "2025-09-30T17:53:21.620008"
+  },
+  {
+    "id": "doc_teacher_008_2",
+    "teacherId": "teacher_008",
+    "title": "تقييم الطلاب - التاريخ والجغرافيا",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_008_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_008_2/file_2.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "مهم"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-10-24T17:53:21.620055",
+    "updatedAt": "2025-09-30T17:53:21.620063"
+  },
+  {
+    "id": "doc_teacher_008_3",
+    "teacherId": "teacher_008",
+    "title": "تحضير الدرس - التربية الإسلامية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_008_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_008_3/file_2.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-06-29T17:53:21.620106",
+    "updatedAt": "2025-09-30T17:53:21.620114"
+  },
+  {
+    "id": "doc_teacher_009_1",
+    "teacherId": "teacher_009",
+    "title": "ورقة عمل - اللغة العربية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_009_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_009_1/file_2.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "مكتمل",
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-06-10T17:53:21.620174",
+    "updatedAt": "2025-09-30T17:53:21.620201"
+  },
+  {
+    "id": "doc_teacher_009_2",
+    "teacherId": "teacher_009",
+    "title": "ورقة عمل - الرياضيات",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_009_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_009_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_009_2/file_3.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-08-11T17:53:21.620251",
+    "updatedAt": "2025-09-30T17:53:21.620260"
+  },
+  {
+    "id": "doc_teacher_009_3",
+    "teacherId": "teacher_009",
+    "title": "تحضير الدرس - الرياضيات",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_009_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_009_3/file_2.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-05-19T17:53:21.620302",
+    "updatedAt": "2025-09-30T17:53:21.620310"
+  },
+  {
+    "id": "doc_teacher_010_1",
+    "teacherId": "teacher_010",
+    "title": "تحضير الدرس - الرياضيات",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_010_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_010_1/file_2.pdf"
+    ],
+    "tags": [
+      "مراجعة",
+      "محدث",
+      "مهم"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-10T17:53:21.620533",
+    "updatedAt": "2025-09-30T17:53:21.620544"
+  },
+  {
+    "id": "doc_teacher_010_2",
+    "teacherId": "teacher_010",
+    "title": "دفتر اليومية - التربية الفنية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_010_2/file_1.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-05T16:53:21.620612",
+    "updatedAt": "2025-09-30T17:53:21.620623"
+  },
+  {
+    "id": "doc_teacher_010_3",
+    "teacherId": "teacher_010",
+    "title": "تقييم الطلاب - العلوم الطبيعية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_010_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_010_3/file_2.pdf",
+      "pedagogical_documents/doc_teacher_010_3/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-08-26T17:53:21.620674",
+    "updatedAt": "2025-09-30T17:53:21.620685"
+  },
+  {
+    "id": "doc_teacher_011_1",
+    "teacherId": "teacher_011",
+    "title": "تقييم الطلاب - التربية البدنية",
+    "type": "تقييم الطلاب",
+    "content": "تقييم شامل لأداء الطلاب ومستوى تحصيلهم الدراسي.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_011_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_011_1/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "محدث",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-03-03T16:53:21.620736",
+    "updatedAt": "2025-09-30T17:53:21.620745"
+  },
+  {
+    "id": "doc_teacher_011_2",
+    "teacherId": "teacher_011",
+    "title": "ورقة عمل - اللغة الفرنسية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_011_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_011_2/file_2.pdf"
+    ],
+    "tags": [
+      "مراجعة",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-07-09T17:53:21.620878",
+    "updatedAt": "2025-09-30T17:53:21.620891"
+  },
+  {
+    "id": "doc_teacher_011_3",
+    "teacherId": "teacher_011",
+    "title": "ورقة عمل - العلوم الطبيعية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_011_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_011_3/file_2.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-04-15T17:53:21.620959",
+    "updatedAt": "2025-09-30T17:53:21.620970"
+  },
+  {
+    "id": "doc_teacher_011_4",
+    "teacherId": "teacher_011",
+    "title": "توزيع شهري - التربية البدنية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_011_4/file_1.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-03-16T17:53:21.621014",
+    "updatedAt": "2025-09-30T17:53:21.621025"
+  },
+  {
+    "id": "doc_teacher_011_5",
+    "teacherId": "teacher_011",
+    "title": "دفتر اليومية - التربية الفنية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_011_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_011_5/file_2.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "مراجعة",
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-06-10T17:53:21.621074",
+    "updatedAt": "2025-09-30T17:53:21.621083"
+  },
+  {
+    "id": "doc_teacher_012_1",
+    "teacherId": "teacher_012",
+    "title": "توزيع شهري - اللغة العربية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_012_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_012_1/file_2.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "مهم",
+      "مراجعة"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-15T17:53:21.621145",
+    "updatedAt": "2025-09-30T17:53:21.621154"
+  },
+  {
+    "id": "doc_teacher_012_2",
+    "teacherId": "teacher_012",
+    "title": "امتحان - اللغة العربية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_012_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_012_2/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "محدث",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-08-27T17:53:21.621224",
+    "updatedAt": "2025-09-30T17:53:21.621233"
+  },
+  {
+    "id": "doc_teacher_012_3",
+    "teacherId": "teacher_012",
+    "title": "برنامج سنوي - اللغة الفرنسية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_012_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_012_3/file_2.pdf",
+      "pedagogical_documents/doc_teacher_012_3/file_3.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-04-26T17:53:21.621301",
+    "updatedAt": "2025-09-30T17:53:21.621310"
+  },
+  {
+    "id": "doc_teacher_013_1",
+    "teacherId": "teacher_013",
+    "title": "امتحان - اللغة العربية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_013_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_013_1/file_2.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-15T17:53:21.621360",
+    "updatedAt": "2025-09-30T17:53:21.621369"
+  },
+  {
+    "id": "doc_teacher_013_2",
+    "teacherId": "teacher_013",
+    "title": "ورقة عمل - التربية الفنية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_013_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_013_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_013_2/file_3.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "محدث"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-04-27T17:53:21.621412",
+    "updatedAt": "2025-09-30T17:53:21.621424"
+  },
+  {
+    "id": "doc_teacher_013_3",
+    "teacherId": "teacher_013",
+    "title": "مذكرة بيداغوجية - التربية الفنية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_013_3/file_1.pdf"
+    ],
+    "tags": [
+      "عاجل",
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-11T16:53:21.621469",
+    "updatedAt": "2025-09-30T17:53:21.621484"
+  },
+  {
+    "id": "doc_teacher_013_4",
+    "teacherId": "teacher_013",
+    "title": "امتحان - التربية الفنية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_013_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_013_4/file_2.pdf"
+    ],
+    "tags": [
+      "مكتمل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-06-01T17:53:21.621543",
+    "updatedAt": "2025-09-30T17:53:21.621553"
+  },
+  {
+    "id": "doc_teacher_013_5",
+    "teacherId": "teacher_013",
+    "title": "امتحان - التربية البدنية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_013_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_013_5/file_2.pdf",
+      "pedagogical_documents/doc_teacher_013_5/file_3.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "عاجل",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-02-14T16:53:21.621813",
+    "updatedAt": "2025-09-30T17:53:21.621829"
+  },
+  {
+    "id": "doc_teacher_014_1",
+    "teacherId": "teacher_014",
+    "title": "دفتر اليومية - العلوم الطبيعية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_014_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_014_1/file_2.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-02-24T16:53:21.621876",
+    "updatedAt": "2025-09-30T17:53:21.621885"
+  },
+  {
+    "id": "doc_teacher_014_2",
+    "teacherId": "teacher_014",
+    "title": "تحضير الدرس - التربية الفنية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_014_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_014_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_014_2/file_3.pdf"
+    ],
+    "tags": [
+      "مكتمل"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-26T16:53:21.621926",
+    "updatedAt": "2025-09-30T17:53:21.621933"
+  },
+  {
+    "id": "doc_teacher_014_3",
+    "teacherId": "teacher_014",
+    "title": "توزيع شهري - التربية البدنية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_014_3/file_1.pdf"
+    ],
+    "tags": [
+      "مراجعة",
+      "مكتمل",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-10-31T17:53:21.621978",
+    "updatedAt": "2025-09-30T17:53:21.621985"
+  },
+  {
+    "id": "doc_teacher_015_1",
+    "teacherId": "teacher_015",
+    "title": "برنامج سنوي - اللغة الفرنسية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_015_1/file_1.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "عاجل",
+      "مكتمل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-08-21T17:53:21.622199",
+    "updatedAt": "2025-09-30T17:53:21.622209"
+  },
+  {
+    "id": "doc_teacher_015_2",
+    "teacherId": "teacher_015",
+    "title": "دفتر اليومية - التربية الإسلامية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_015_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_015_2/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-06-09T17:53:21.622258",
+    "updatedAt": "2025-09-30T17:53:21.622266"
+  },
+  {
+    "id": "doc_teacher_015_3",
+    "teacherId": "teacher_015",
+    "title": "مذكرة بيداغوجية - العلوم الطبيعية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_015_3/file_1.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-09-08T17:53:21.622314",
+    "updatedAt": "2025-09-30T17:53:21.622321"
+  },
+  {
+    "id": "doc_teacher_015_4",
+    "teacherId": "teacher_015",
+    "title": "تحضير الدرس - التربية الفنية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_015_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_015_4/file_2.pdf",
+      "pedagogical_documents/doc_teacher_015_4/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-02-11T16:53:21.622368",
+    "updatedAt": "2025-09-30T17:53:21.622375"
+  },
+  {
+    "id": "doc_teacher_015_5",
+    "teacherId": "teacher_015",
+    "title": "تحضير الدرس - التربية الفنية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_015_5/file_1.pdf"
+    ],
+    "tags": [
+      "مراجعة"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-22T16:53:21.622419",
+    "updatedAt": "2025-09-30T17:53:21.622427"
+  },
+  {
+    "id": "doc_teacher_016_1",
+    "teacherId": "teacher_016",
+    "title": "تحضير الدرس - الرياضيات",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_016_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_016_1/file_2.pdf"
+    ],
+    "tags": [
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-05-10T17:53:21.622471",
+    "updatedAt": "2025-09-30T17:53:21.622485"
+  },
+  {
+    "id": "doc_teacher_016_2",
+    "teacherId": "teacher_016",
+    "title": "تحضير الدرس - التربية الفنية",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_016_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_016_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_016_2/file_3.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-14T17:53:21.622528",
+    "updatedAt": "2025-09-30T17:53:21.622536"
+  },
+  {
+    "id": "doc_teacher_016_3",
+    "teacherId": "teacher_016",
+    "title": "ورقة عمل - اللغة العربية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_016_3/file_1.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-05-26T17:53:21.622601",
+    "updatedAt": "2025-09-30T17:53:21.622619"
+  },
+  {
+    "id": "doc_teacher_016_4",
+    "teacherId": "teacher_016",
+    "title": "امتحان - التربية الفنية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_016_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_016_4/file_2.pdf",
+      "pedagogical_documents/doc_teacher_016_4/file_3.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-09-17T17:53:21.622685",
+    "updatedAt": "2025-09-30T17:53:21.622693"
+  },
+  {
+    "id": "doc_teacher_016_5",
+    "teacherId": "teacher_016",
+    "title": "توزيع شهري - اللغة الفرنسية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_016_5/file_1.pdf"
+    ],
+    "tags": [
+      "مكتمل"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-03-27T17:53:21.622741",
+    "updatedAt": "2025-09-30T17:53:21.622749"
+  },
+  {
+    "id": "doc_teacher_017_1",
+    "teacherId": "teacher_017",
+    "title": "برنامج سنوي - الرياضيات",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_017_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_017_1/file_2.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-09-14T17:53:21.622815",
+    "updatedAt": "2025-09-30T17:53:21.622824"
+  },
+  {
+    "id": "doc_teacher_017_2",
+    "teacherId": "teacher_017",
+    "title": "ورقة عمل - اللغة العربية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_017_2/file_1.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-05-30T17:53:21.622867",
+    "updatedAt": "2025-09-30T17:53:21.622876"
+  },
+  {
+    "id": "doc_teacher_017_3",
+    "teacherId": "teacher_017",
+    "title": "تحضير الدرس - التاريخ والجغرافيا",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_017_3/file_1.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-02-14T16:53:21.622917",
+    "updatedAt": "2025-09-30T17:53:21.622924"
+  },
+  {
+    "id": "doc_teacher_017_4",
+    "teacherId": "teacher_017",
+    "title": "مذكرة بيداغوجية - الرياضيات",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_017_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_017_4/file_2.pdf",
+      "pedagogical_documents/doc_teacher_017_4/file_3.pdf"
+    ],
+    "tags": [
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-01-21T16:53:21.622964",
+    "updatedAt": "2025-09-30T17:53:21.622971"
+  },
+  {
+    "id": "doc_teacher_017_5",
+    "teacherId": "teacher_017",
+    "title": "برنامج سنوي - التربية الإسلامية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_017_5/file_1.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-04-18T17:53:21.623012",
+    "updatedAt": "2025-09-30T17:53:21.623020"
+  },
+  {
+    "id": "doc_teacher_018_1",
+    "teacherId": "teacher_018",
+    "title": "امتحان - الرياضيات",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_018_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_018_1/file_2.pdf",
+      "pedagogical_documents/doc_teacher_018_1/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-11T16:53:21.623078",
+    "updatedAt": "2025-09-30T17:53:21.623153"
+  },
+  {
+    "id": "doc_teacher_018_2",
+    "teacherId": "teacher_018",
+    "title": "مذكرة بيداغوجية - اللغة العربية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_018_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_018_2/file_2.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "محدث",
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-03-12T17:53:21.623248",
+    "updatedAt": "2025-09-30T17:53:21.623263"
+  },
+  {
+    "id": "doc_teacher_018_3",
+    "teacherId": "teacher_018",
+    "title": "توزيع شهري - اللغة الفرنسية",
+    "type": "توزيع شهري",
+    "content": "تفصيل الدروس والأنشطة لكل شهر.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_018_3/file_1.pdf",
+      "pedagogical_documents/doc_teacher_018_3/file_2.pdf"
+    ],
+    "tags": [
+      "محدث",
+      "مراجعة",
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-09-03T17:53:21.623303",
+    "updatedAt": "2025-09-30T17:53:21.623311"
+  },
+  {
+    "id": "doc_teacher_019_1",
+    "teacherId": "teacher_019",
+    "title": "امتحان - التاريخ والجغرافيا",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_019_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_019_1/file_2.pdf",
+      "pedagogical_documents/doc_teacher_019_1/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل",
+      "مراجعة"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-04-08T17:53:21.623385",
+    "updatedAt": "2025-09-30T17:53:21.623394"
+  },
+  {
+    "id": "doc_teacher_019_2",
+    "teacherId": "teacher_019",
+    "title": "ورقة عمل - التربية البدنية",
+    "type": "ورقة عمل",
+    "content": "تمارين وأنشطة للطلاب لتعزيز التعلم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_019_2/file_1.pdf",
+      "pedagogical_documents/doc_teacher_019_2/file_2.pdf",
+      "pedagogical_documents/doc_teacher_019_2/file_3.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "مراجعة",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-01-23T16:53:21.623433",
+    "updatedAt": "2025-09-30T17:53:21.623441"
+  },
+  {
+    "id": "doc_teacher_019_3",
+    "teacherId": "teacher_019",
+    "title": "دفتر اليومية - العلوم الطبيعية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_019_3/file_1.pdf"
+    ],
+    "tags": [
+      "محدث"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-07-26T17:53:21.623475",
+    "updatedAt": "2025-09-30T17:53:21.623482"
+  },
+  {
+    "id": "doc_teacher_019_4",
+    "teacherId": "teacher_019",
+    "title": "مذكرة بيداغوجية - التربية البدنية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_019_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_019_4/file_2.pdf"
+    ],
+    "tags": [
+      "جديد",
+      "محدث"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-01-24T16:53:21.623523",
+    "updatedAt": "2025-09-30T17:53:21.623534"
+  },
+  {
+    "id": "doc_teacher_019_5",
+    "teacherId": "teacher_019",
+    "title": "مذكرة بيداغوجية - العلوم الطبيعية",
+    "type": "مذكرة بيداغوجية",
+    "content": "تحضير مفصل للدرس يتضمن الأهداف والوسائل والطرق المستخدمة.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_019_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_019_5/file_2.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "جديد"
+    ],
+    "isPublic": true,
+    "createdAt": "2024-10-29T17:53:21.623575",
+    "updatedAt": "2025-09-30T17:53:21.623582"
+  },
+  {
+    "id": "doc_teacher_020_1",
+    "teacherId": "teacher_020",
+    "title": "برنامج سنوي - العلوم الطبيعية",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_020_1/file_1.pdf",
+      "pedagogical_documents/doc_teacher_020_1/file_2.pdf"
+    ],
+    "tags": [
+      "مكتمل",
+      "مهم"
+    ],
+    "isPublic": false,
+    "createdAt": "2024-11-25T16:53:21.623623",
+    "updatedAt": "2025-09-30T17:53:21.623631"
+  },
+  {
+    "id": "doc_teacher_020_2",
+    "teacherId": "teacher_020",
+    "title": "تحضير الدرس - التاريخ والجغرافيا",
+    "type": "تحضير الدرس",
+    "content": "خطة تفصيلية لتقديم الدرس مع الأنشطة والتقييم.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_020_2/file_1.pdf"
+    ],
+    "tags": [
+      "عاجل",
+      "مهم"
+    ],
+    "isPublic": true,
+    "createdAt": "2025-07-11T17:53:21.623671",
+    "updatedAt": "2025-09-30T17:53:21.623677"
+  },
+  {
+    "id": "doc_teacher_020_3",
+    "teacherId": "teacher_020",
+    "title": "دفتر اليومية - العلوم الطبيعية",
+    "type": "دفتر اليومية",
+    "content": "تسجيل الأنشطة اليومية والدروس المقدمة للطلاب مع ملاحظات حول التقدم والصعوبات.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_020_3/file_1.pdf"
+    ],
+    "tags": [
+      "مهم",
+      "جديد"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-09-26T17:53:21.623714",
+    "updatedAt": "2025-09-30T17:53:21.623721"
+  },
+  {
+    "id": "doc_teacher_020_4",
+    "teacherId": "teacher_020",
+    "title": "برنامج سنوي - الرياضيات",
+    "type": "برنامج سنوي",
+    "content": "توزيع المنهج على مدار السنة الدراسية.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_020_4/file_1.pdf",
+      "pedagogical_documents/doc_teacher_020_4/file_2.pdf",
+      "pedagogical_documents/doc_teacher_020_4/file_3.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-06-06T17:53:21.623756",
+    "updatedAt": "2025-09-30T17:53:21.623765"
+  },
+  {
+    "id": "doc_teacher_020_5",
+    "teacherId": "teacher_020",
+    "title": "امتحان - التربية الفنية",
+    "type": "امتحان",
+    "content": "أسئلة تقييمية لقياس مستوى الطلاب.",
+    "filePaths": [
+      "pedagogical_documents/doc_teacher_020_5/file_1.pdf",
+      "pedagogical_documents/doc_teacher_020_5/file_2.pdf"
+    ],
+    "tags": [
+      "عاجل"
+    ],
+    "isPublic": false,
+    "createdAt": "2025-07-01T17:53:21.623807",
+    "updatedAt": "2025-09-30T17:53:21.623815"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "report_teacher_001_001",
+    "teacherId": "teacher_001",
+    "inspectorId": "inspector_2",
+    "type": "زيارة توجيهية",
+    "title": "تقرير تفتيش للأستاذ أحمد محمد علي",
+    "visitDate": "2025-02-25T16:53:21.706798",
+    "duration": "2 ساعات",
+    "classObserved": "السنة 1",
+    "subjectObserved": "اللغة العربية",
+    "strengths": [
+      "إدارة فعالة للصف",
+      "تفاعل جيد مع الطلاب"
+    ],
+    "weaknesses": [
+      "تطوير مهارات التواصل"
+    ],
+    "recommendations": [
+      "تنويع أساليب التقييم والتقويم",
+      "زيادة الأنشطة التفاعلية في الصف"
+    ],
+    "overallRating": 2,
+    "followUpRequired": true,
+    "nextVisitDate": "2025-11-24T16:53:21.707149",
+    "attachments": [],
+    "status": "completed",
+    "createdAt": "2024-11-10T16:53:21.707299",
+    "updatedAt": "2025-09-30T17:53:21.707306"
+  },
+  {
+    "id": "report_teacher_002_001",
+    "teacherId": "teacher_002",
+    "inspectorId": "inspector_3",
+    "type": "تفتيش بيداغوجي",
+    "title": "تقرير تفتيش للأستاذ فاطمة الزهراء بنت حسن",
+    "visitDate": "2024-12-30T16:53:21.707323",
+    "duration": "2 ساعات",
+    "classObserved": "السنة 1",
+    "subjectObserved": "اللغة العربية",
+    "strengths": [
+      "استخدام الوسائل التعليمية",
+      "إتقان المادة العلمية"
+    ],
+    "weaknesses": [
+      "استخدام أكثر للتكنولوجيا",
+      "زيادة التفاعل مع الطلاب الضعاف"
+    ],
+    "recommendations": [
+      "تطوير مهارات استخدام التكنولوجيا في التعليم",
+      "تنويع أساليب التقييم والتقويم",
+      "تحسين التواصل مع أولياء الأمور"
+    ],
+    "overallRating": 4,
+    "followUpRequired": true,
+    "nextVisitDate": "2025-12-01T16:53:21.707333",
+    "attachments": [
+      "inspection_reports/report_teacher_002_001/attachment_1.pdf",
+      "inspection_reports/report_teacher_002_001/attachment_2.pdf"
+    ],
+    "status": "completed",
+    "createdAt": "2025-06-12T17:53:21.707340",
+    "updatedAt": "2025-09-30T17:53:21.707343"
+  },
+  {
+    "id": "report_teacher_003_001",
+    "teacherId": "teacher_003",
+    "inspectorId": "inspector_1",
+    "type": "متابعة",
+    "title": "تقرير تفتيش للأستاذ محمد الأمين بن عبد الله",
+    "visitDate": "2025-07-25T17:53:21.707349",
+    "duration": "3 ساعات",
+    "classObserved": "السنة 5",
+    "subjectObserved": "التاريخ والجغرافيا",
+    "strengths": [
+      "إدارة فعالة للصف"
+    ],
+    "weaknesses": [
+      "تحسين إدارة الوقت"
+    ],
+    "recommendations": [
+      "حضور دورات تدريبية في طرق التدريس الحديثة",
+      "تطوير مهارات استخدام التكنولوجيا في التعليم"
+    ],
+    "overallRating": 1,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-12-15T16:53:21.707355",
+    "attachments": [
+      "inspection_reports/report_teacher_003_001/attachment_1.pdf",
+      "inspection_reports/report_teacher_003_001/attachment_2.pdf"
+    ],
+    "status": "completed",
+    "createdAt": "2024-12-18T16:53:21.707359",
+    "updatedAt": "2025-09-30T17:53:21.707361"
+  },
+  {
+    "id": "report_teacher_004_001",
+    "teacherId": "teacher_004",
+    "inspectorId": "inspector_2",
+    "type": "زيارة توجيهية",
+    "title": "تقرير تفتيش للأستاذ خديجة بنت عمر",
+    "visitDate": "2025-04-19T17:53:21.707367",
+    "duration": "2 ساعات",
+    "classObserved": "السنة 2",
+    "subjectObserved": "التاريخ والجغرافيا",
+    "strengths": [
+      "تفاعل جيد مع الطلاب",
+      "استخدام الوسائل التعليمية"
+    ],
+    "weaknesses": [
+      "تطوير مهارات التواصل",
+      "تحسين إدارة الوقت"
+    ],
+    "recommendations": [
+      "زيادة الأنشطة التفاعلية في الصف",
+      "حضور دورات تدريبية في طرق التدريس الحديثة"
+    ],
+    "overallRating": 4,
+    "followUpRequired": true,
+    "nextVisitDate": "2025-11-26T16:53:21.707384",
+    "attachments": [
+      "inspection_reports/report_teacher_004_001/attachment_1.pdf",
+      "inspection_reports/report_teacher_004_001/attachment_2.pdf"
+    ],
+    "status": "completed",
+    "createdAt": "2025-02-09T16:53:21.707387",
+    "updatedAt": "2025-09-30T17:53:21.707390"
+  },
+  {
+    "id": "report_teacher_005_001",
+    "teacherId": "teacher_005",
+    "inspectorId": "inspector_3",
+    "type": "متابعة",
+    "title": "تقرير تفتيش للأستاذ عبد الرحمن بن أحمد",
+    "visitDate": "2024-10-01T17:53:21.707396",
+    "duration": "2 ساعات",
+    "classObserved": "السنة 5",
+    "subjectObserved": "التاريخ والجغرافيا",
+    "strengths": [
+      "استخدام طرق تدريس متنوعة",
+      "إدارة فعالة للصف",
+      "تحضير جيد للدروس",
+      "استخدام الوسائل التعليمية"
+    ],
+    "weaknesses": [
+      "تطوير مهارات التواصل"
+    ],
+    "recommendations": [
+      "تنويع أساليب التقييم والتقويم",
+      "تحسين التواصل مع أولياء الأمور"
+    ],
+    "overallRating": 5,
+    "followUpRequired": true,
+    "nextVisitDate": "2025-12-05T16:53:21.707403",
+    "attachments": [],
+    "status": "completed",
+    "createdAt": "2024-12-27T16:53:21.707406",
+    "updatedAt": "2025-09-30T17:53:21.707408"
+  },
+  {
+    "id": "report_teacher_006_001",
+    "teacherId": "teacher_006",
+    "inspectorId": "inspector_1",
+    "type": "زيارة توجيهية",
+    "title": "تقرير تفتيش للأستاذ زينب بنت محمد",
+    "visitDate": "2025-09-24T17:53:21.707413",
+    "duration": "2 ساعات",
+    "classObserved": "السنة 3",
+    "subjectObserved": "الرياضيات",
+    "strengths": [
+      "إدارة فعالة للصف",
+      "إتقان المادة العلمية",
+      "استخدام الوسائل التعليمية"
+    ],
+    "weaknesses": [
+      "استخدام أكثر للتكنولوجيا",
+      "الحاجة لتنويع أساليب التقييم"
+    ],
+    "recommendations": [
+      "زيادة الأنشطة التفاعلية في الصف",
+      "تطوير مهارات استخدام التكنولوجيا في التعليم"
+    ],
+    "overallRating": 3,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-12-04T16:53:21.707420",
+    "attachments": [
+      "inspection_reports/report_teacher_006_001/attachment_1.pdf",
+      "inspection_reports/report_teacher_006_001/attachment_2.pdf"
+    ],
+    "status": "completed",
+    "createdAt": "2025-03-10T17:53:21.707423",
+    "updatedAt": "2025-09-30T17:53:21.707426"
+  },
+  {
+    "id": "report_teacher_007_001",
+    "teacherId": "teacher_007",
+    "inspectorId": "inspector_2",
+    "type": "زيارة توجيهية",
+    "title": "تقرير تفتيش للأستاذ يوسف بن علي",
+    "visitDate": "2025-09-13T17:53:21.707431",
+    "duration": "3 ساعات",
+    "classObserved": "السنة 2",
+    "subjectObserved": "التربية الفنية",
+    "strengths": [
+      "استخدام طرق تدريس متنوعة",
+      "استخدام الوسائل التعليمية",
+      "إدارة فعالة للصف"
+    ],
+    "weaknesses": [
+      "تحسين إدارة الوقت"
+    ],
+    "recommendations": [
+      "زيادة الأنشطة التفاعلية في الصف",
+      "حضور دورات تدريبية في طرق التدريس الحديثة"
+    ],
+    "overallRating": 1,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-11-04T16:53:21.707437",
+    "attachments": [],
+    "status": "completed",
+    "createdAt": "2025-02-16T16:53:21.707440",
+    "updatedAt": "2025-09-30T17:53:21.707443"
+  },
+  {
+    "id": "report_teacher_008_001",
+    "teacherId": "teacher_008",
+    "inspectorId": "inspector_3",
+    "type": "متابعة",
+    "title": "تقرير تفتيش للأستاذ مريم بنت عبد الله",
+    "visitDate": "2024-11-08T16:53:21.707449",
+    "duration": "1 ساعات",
+    "classObserved": "السنة 2",
+    "subjectObserved": "العلوم الطبيعية",
+    "strengths": [
+      "تحضير جيد للدروس",
+      "إدارة فعالة للصف",
+      "استخدام طرق تدريس متنوعة",
+      "إتقان المادة العلمية"
+    ],
+    "weaknesses": [
+      "الحاجة لتنويع أساليب التقييم"
+    ],
+    "recommendations": [
+      "زيادة الأنشطة التفاعلية في الصف",
+      "تنويع أساليب التقييم والتقويم"
+    ],
+    "overallRating": 4,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-12-17T16:53:21.707455",
+    "attachments": [
+      "inspection_reports/report_teacher_008_001/attachment_1.pdf",
+      "inspection_reports/report_teacher_008_001/attachment_2.pdf"
+    ],
+    "status": "completed",
+    "createdAt": "2025-07-18T17:53:21.707458",
+    "updatedAt": "2025-09-30T17:53:21.707461"
+  },
+  {
+    "id": "report_teacher_009_001",
+    "teacherId": "teacher_009",
+    "inspectorId": "inspector_1",
+    "type": "متابعة",
+    "title": "تقرير تفتيش للأستاذ حسن بن محمد",
+    "visitDate": "2025-03-18T17:53:21.707466",
+    "duration": "3 ساعات",
+    "classObserved": "السنة 5",
+    "subjectObserved": "التربية الإسلامية",
+    "strengths": [
+      "إدارة فعالة للصف"
+    ],
+    "weaknesses": [
+      "تحسين إدارة الوقت"
+    ],
+    "recommendations": [
+      "تحسين التواصل مع أولياء الأمور"
+    ],
+    "overallRating": 1,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-11-19T16:53:21.707472",
+    "attachments": [],
+    "status": "completed",
+    "createdAt": "2025-03-22T17:53:21.707475",
+    "updatedAt": "2025-09-30T17:53:21.707477"
+  },
+  {
+    "id": "report_teacher_010_001",
+    "teacherId": "teacher_010",
+    "inspectorId": "inspector_2",
+    "type": "تفتيش إداري",
+    "title": "تقرير تفتيش للأستاذ عائشة بنت أحمد",
+    "visitDate": "2025-09-06T17:53:21.707482",
+    "duration": "3 ساعات",
+    "classObserved": "السنة 2",
+    "subjectObserved": "التربية الإسلامية",
+    "strengths": [
+      "إدارة فعالة للصف",
+      "استخدام الوسائل التعليمية"
+    ],
+    "weaknesses": [
+      "استخدام أكثر للتكنولوجيا"
+    ],
+    "recommendations": [
+      "حضور دورات تدريبية في طرق التدريس الحديثة",
+      "تحسين التواصل مع أولياء الأمور"
+    ],
+    "overallRating": 3,
+    "followUpRequired": false,
+    "nextVisitDate": "2025-12-19T16:53:21.707488",
+    "attachments": [],
+    "status": "completed",
+    "createdAt": "2025-08-16T17:53:21.707491",
+    "updatedAt": "2025-09-30T17:53:21.707493"
+  }
+]

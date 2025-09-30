@@ -1,0 +1,240 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper functions for role-based access control
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getUserRole() {
+      return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role;
+    }
+    
+    function isTeacher() {
+      return isAuthenticated() && getUserRole() == 'teacher';
+    }
+    
+    function isInspector() {
+      return isAuthenticated() && getUserRole() == 'inspector';
+    }
+    
+    function isDirector() {
+      return isAuthenticated() && getUserRole() == 'director';
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && getUserRole() == 'admin';
+    }
+    
+    function getUserData() {
+      return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data;
+    }
+    
+    function getTeacherData(teacherId) {
+      return firestore.get(/databases/(default)/documents/teachers/$(teacherId)).data;
+    }
+    
+    function canAccessTeacherFiles(teacherId) {
+      let userData = getUserData();
+      let teacherData = getTeacherData(teacherId);
+      
+      // Teachers can only access their own files
+      if (isTeacher()) {
+        return request.auth.uid == teacherId;
+      }
+      
+      // Inspectors can access files of teachers in their communes
+      if (isInspector()) {
+        return teacherData.commune in userData.communes;
+      }
+      
+      // Directors can access files of teachers in their establishment
+      if (isDirector()) {
+        return teacherData.establishmentId == userData.establishmentId;
+      }
+      
+      // Admins can access all files
+      return isAdmin();
+    }
+    
+    function isValidFileType() {
+      return request.resource.contentType.matches('image/.*') ||
+             request.resource.contentType.matches('application/pdf') ||
+             request.resource.contentType.matches('application/msword') ||
+             request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.wordprocessingml.document') ||
+             request.resource.contentType.matches('application/vnd.ms-excel') ||
+             request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.spreadsheetml.sheet') ||
+             request.resource.contentType.matches('application/vnd.ms-powerpoint') ||
+             request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.presentationml.presentation') ||
+             request.resource.contentType.matches('text/plain');
+    }
+    
+    function isValidFileSize() {
+      return request.resource.size <= 50 * 1024 * 1024; // 50MB max
+    }
+    
+    function isValidImageSize() {
+      return request.resource.size <= 5 * 1024 * 1024; // 5MB max for images
+    }
+    
+    // Profile images rules
+    match /profile_images/{userId}/{fileName} {
+      allow read: if isAuthenticated() && (
+        // Users can read their own profile images
+        request.auth.uid == userId ||
+        // Other authenticated users can read profile images (for display purposes)
+        true
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Users can upload/update their own profile images
+        request.auth.uid == userId &&
+        isValidImageSize() &&
+        request.resource.contentType.matches('image/.*')
+      );
+      
+      allow delete: if isAuthenticated() && (
+        // Users can delete their own profile images
+        request.auth.uid == userId ||
+        // Admins can delete any profile image
+        isAdmin()
+      );
+    }
+    
+    // Pedagogical documents files rules
+    match /pedagogical_documents/{teacherId}/{documentId}/{fileName} {
+      allow read: if isAuthenticated() && canAccessTeacherFiles(teacherId);
+      
+      allow write: if isAuthenticated() && (
+        // Teachers can upload files to their own documents
+        (isTeacher() && request.auth.uid == teacherId) ||
+        // Admins can upload files to any document
+        isAdmin()
+      ) && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAuthenticated() && (
+        // Teachers can delete files from their own documents
+        (isTeacher() && request.auth.uid == teacherId) ||
+        // Admins can delete any file
+        isAdmin()
+      );
+    }
+    
+    // Inspection report attachments rules
+    match /inspection_reports/{inspectorId}/{reportId}/{fileName} {
+      allow read: if isAuthenticated() && (
+        // Inspectors can read their own report attachments
+        (isInspector() && request.auth.uid == inspectorId) ||
+        // Teachers can read attachments of reports about them
+        (isTeacher() && 
+         firestore.get(/databases/(default)/documents/inspection_reports/$(reportId)).data.teacherId == request.auth.uid) ||
+        // Directors can read report attachments for teachers in their establishment
+        (isDirector() && 
+         getTeacherData(firestore.get(/databases/(default)/documents/inspection_reports/$(reportId)).data.teacherId).establishmentId == getUserData().establishmentId) ||
+        // Admins can read all report attachments
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Inspectors can upload attachments to their own reports
+        (isInspector() && request.auth.uid == inspectorId) ||
+        // Admins can upload attachments to any report
+        isAdmin()
+      ) && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAuthenticated() && (
+        // Inspectors can delete attachments from their own reports
+        (isInspector() && request.auth.uid == inspectorId) ||
+        // Admins can delete any attachment
+        isAdmin()
+      );
+    }
+    
+    // System files rules (logos, templates, etc.)
+    match /system/{fileName} {
+      allow read: if isAuthenticated();
+      
+      allow write: if isAdmin() && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAdmin();
+    }
+    
+    // Temporary uploads rules
+    match /temp_uploads/{userId}/{fileName} {
+      allow read: if isAuthenticated() && (
+        // Users can read their own temporary uploads
+        request.auth.uid == userId ||
+        // Admins can read all temporary uploads
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Users can upload to their own temp folder
+        request.auth.uid == userId ||
+        // Admins can upload to any temp folder
+        isAdmin()
+      ) && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAuthenticated() && (
+        // Users can delete their own temporary uploads
+        request.auth.uid == userId ||
+        // Admins can delete any temporary upload
+        isAdmin()
+      );
+    }
+    
+    // Backup files rules (admin only)
+    match /backups/{fileName} {
+      allow read: if isAdmin();
+      allow write: if isAdmin();
+      allow delete: if isAdmin();
+    }
+    
+    // Establishment documents rules
+    match /establishments/{establishmentId}/{fileName} {
+      allow read: if isAuthenticated() && (
+        // Directors can read their establishment documents
+        (isDirector() && getUserData().establishmentId == establishmentId) ||
+        // Teachers can read their establishment documents
+        (isTeacher() && getUserData().establishmentId == establishmentId) ||
+        // Inspectors can read establishment documents in their communes
+        (isInspector() && 
+         firestore.get(/databases/(default)/documents/establishments/$(establishmentId)).data.commune in getUserData().communes) ||
+        // Admins can read all establishment documents
+        isAdmin()
+      );
+      
+      allow write: if isAuthenticated() && (
+        // Directors can upload documents to their establishment
+        (isDirector() && getUserData().establishmentId == establishmentId) ||
+        // Admins can upload documents to any establishment
+        isAdmin()
+      ) && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAuthenticated() && (
+        // Directors can delete documents from their establishment
+        (isDirector() && getUserData().establishmentId == establishmentId) ||
+        // Admins can delete any establishment document
+        isAdmin()
+      );
+    }
+    
+    // Archive files rules
+    match /archives/{year}/{category}/{fileName} {
+      allow read: if isAuthenticated() && (
+        // All authenticated users can read archived files
+        true
+      );
+      
+      allow write: if isAdmin() && isValidFileType() && isValidFileSize();
+      
+      allow delete: if isAdmin();
+    }
+    
+    // Default deny rule for any other paths
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "teacher_001",
+    "email": "teacher1@education.dz",
+    "fullName": "أحمد محمد علي",
+    "role": "teacher",
+    "employeeNumber": "TCH001",
+    "establishmentId": "establishment_001",
+    "commune": "commune_001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.607263"
+  },
+  {
+    "id": "teacher_002",
+    "email": "teacher2@education.dz",
+    "fullName": "فاطمة الزهراء بنت حسن",
+    "role": "teacher",
+    "employeeNumber": "TCH002",
+    "establishmentId": "establishment_002",
+    "commune": "commune_002",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609355"
+  },
+  {
+    "id": "teacher_003",
+    "email": "teacher3@education.dz",
+    "fullName": "محمد الأمين بن عبد الله",
+    "role": "teacher",
+    "employeeNumber": "TCH003",
+    "establishmentId": "establishment_003",
+    "commune": "commune_003",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609466"
+  },
+  {
+    "id": "teacher_004",
+    "email": "teacher4@education.dz",
+    "fullName": "خديجة بنت عمر",
+    "role": "teacher",
+    "employeeNumber": "TCH004",
+    "establishmentId": "establishment_004",
+    "commune": "commune_004",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609566"
+  },
+  {
+    "id": "teacher_005",
+    "email": "teacher5@education.dz",
+    "fullName": "عبد الرحمن بن أحمد",
+    "role": "teacher",
+    "employeeNumber": "TCH005",
+    "establishmentId": "establishment_005",
+    "commune": "commune_005",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609682"
+  },
+  {
+    "id": "teacher_006",
+    "email": "teacher6@education.dz",
+    "fullName": "زينب بنت محمد",
+    "role": "teacher",
+    "employeeNumber": "TCH006",
+    "establishmentId": "establishment_001",
+    "commune": "commune_001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609813"
+  },
+  {
+    "id": "teacher_007",
+    "email": "teacher7@education.dz",
+    "fullName": "يوسف بن علي",
+    "role": "teacher",
+    "employeeNumber": "TCH007",
+    "establishmentId": "establishment_002",
+    "commune": "commune_002",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.609911"
+  },
+  {
+    "id": "teacher_008",
+    "email": "teacher8@education.dz",
+    "fullName": "مريم بنت عبد الله",
+    "role": "teacher",
+    "employeeNumber": "TCH008",
+    "establishmentId": "establishment_003",
+    "commune": "commune_003",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610012"
+  },
+  {
+    "id": "teacher_009",
+    "email": "teacher9@education.dz",
+    "fullName": "حسن بن محمد",
+    "role": "teacher",
+    "employeeNumber": "TCH009",
+    "establishmentId": "establishment_004",
+    "commune": "commune_004",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610118"
+  },
+  {
+    "id": "teacher_010",
+    "email": "teacher10@education.dz",
+    "fullName": "عائشة بنت أحمد",
+    "role": "teacher",
+    "employeeNumber": "TCH010",
+    "establishmentId": "establishment_005",
+    "commune": "commune_005",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610220"
+  },
+  {
+    "id": "teacher_011",
+    "email": "teacher11@education.dz",
+    "fullName": "عمر بن يوسف",
+    "role": "teacher",
+    "employeeNumber": "TCH011",
+    "establishmentId": "establishment_001",
+    "commune": "commune_001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610322"
+  },
+  {
+    "id": "teacher_012",
+    "email": "teacher12@education.dz",
+    "fullName": "سعاد بنت حسن",
+    "role": "teacher",
+    "employeeNumber": "TCH012",
+    "establishmentId": "establishment_002",
+    "commune": "commune_002",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610422"
+  },
+  {
+    "id": "teacher_013",
+    "email": "teacher13@education.dz",
+    "fullName": "إبراهيم بن عمر",
+    "role": "teacher",
+    "employeeNumber": "TCH013",
+    "establishmentId": "establishment_003",
+    "commune": "commune_003",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610523"
+  },
+  {
+    "id": "teacher_014",
+    "email": "teacher14@education.dz",
+    "fullName": "نادية بنت علي",
+    "role": "teacher",
+    "employeeNumber": "TCH014",
+    "establishmentId": "establishment_004",
+    "commune": "commune_004",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610640"
+  },
+  {
+    "id": "teacher_015",
+    "email": "teacher15@education.dz",
+    "fullName": "سليم بن محمد",
+    "role": "teacher",
+    "employeeNumber": "TCH015",
+    "establishmentId": "establishment_005",
+    "commune": "commune_005",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610747"
+  },
+  {
+    "id": "teacher_016",
+    "email": "teacher16@education.dz",
+    "fullName": "هدى بنت عبد الله",
+    "role": "teacher",
+    "employeeNumber": "TCH016",
+    "establishmentId": "establishment_001",
+    "commune": "commune_001",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.610902"
+  },
+  {
+    "id": "teacher_017",
+    "email": "teacher17@education.dz",
+    "fullName": "كريم بن أحمد",
+    "role": "teacher",
+    "employeeNumber": "TCH017",
+    "establishmentId": "establishment_002",
+    "commune": "commune_002",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.611010"
+  },
+  {
+    "id": "teacher_018",
+    "email": "teacher18@education.dz",
+    "fullName": "سلمى بنت يوسف",
+    "role": "teacher",
+    "employeeNumber": "TCH018",
+    "establishmentId": "establishment_003",
+    "commune": "commune_003",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.611109"
+  },
+  {
+    "id": "teacher_019",
+    "email": "teacher19@education.dz",
+    "fullName": "طارق بن حسن",
+    "role": "teacher",
+    "employeeNumber": "TCH019",
+    "establishmentId": "establishment_004",
+    "commune": "commune_004",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.611211"
+  },
+  {
+    "id": "teacher_020",
+    "email": "teacher20@education.dz",
+    "fullName": "ليلى بنت عمر",
+    "role": "teacher",
+    "employeeNumber": "TCH020",
+    "establishmentId": "establishment_005",
+    "commune": "commune_005",
+    "isActive": true,
+    "createdAt": "2025-09-30T17:53:21.611313"
+  }
+]
